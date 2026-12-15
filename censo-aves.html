@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<script>document.documentElement.classList.add('js');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Censo Navideño de Aves 2026 · Vegas del Verde</title>
+<meta name="description" content="Vegas del Verde es punto de conteo del Censo Navideño de Aves 2026 junto a SONORA. Te invitamos a observar, registrar y colaborar en Floridablanca, Santander.">
+<link rel="canonical" href="https://vegasdelverde.co/censo-aves.html">
+<link rel="alternate" hreflang="es" href="https://vegasdelverde.co/censo-aves.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Censo Navideño de Aves 2026 · Vegas del Verde">
+<meta property="og:description" content="Vegas del Verde es punto de conteo del Censo Navideño de Aves 2026 junto a SONORA. Te invitamos a observar, registrar y colaborar.">
+<meta property="og:image" content="https://vegasdelverde.co/img/aves/ave-38-carpintero-1200.jpg">
+<meta property="og:url" content="https://vegasdelverde.co/censo-aves.html">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Censo Navideño de Aves 2026 · Vegas del Verde">
+<meta name="twitter:image" content="https://vegasdelverde.co/img/aves/ave-38-carpintero-1200.jpg">
+
+<link rel="icon" type="image/png" href="img/logo/simbolo-vegas.png">
+<link rel="apple-touch-icon" href="img/logo/simbolo-vegas.png">
+
+<!-- Fuentes propias del sitio (styles/fonts/, @font-face en base.css). Nada
+     de CDN: así no se rompe en el navegador de Instagram/Facebook. -->
+<link rel="preload" as="font" type="font/woff2" crossorigin href="styles/fonts/dm-sans-latin.woff2?v=89c7ce3a">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="styles/fonts/fraunces-latin.woff2?v=e75e106b">
+<link rel="preload" as="image" type="image/webp" imagesrcset="img/aves/ave-38-carpintero-600.webp 600w, img/aves/ave-38-carpintero-800.webp 800w, img/aves/ave-38-carpintero-1200.webp 1200w" imagesizes="(min-width: 60em) 44vw, 100vw" fetchpriority="high">
+
+<link rel="stylesheet" href="styles/tokens.css?v=b8041c7c">
+<link rel="stylesheet" href="styles/base.css?v=aa8f119e">
+<link rel="stylesheet" href="styles/shell.css?v=8bfa36d9">
+<link rel="stylesheet" href="styles/sections/home.css?v=1f944e6a">
+<link rel="stylesheet" href="styles/sections/pie.css?v=01c2af19">
+
+<!-- CENSO NAVIDEÑO DE AVES 2026 · versión corta (pedido de Ricardo: una o
+     dos pantallas de celular). Firma: el palito de conteo (||||/) en la ficha.
+     Todo color, tamaño, radio y duración sale de styles/tokens.css. -->
+<style>
+.ca-censo {
+  background: var(--color-fondo-oscuro); color: var(--color-texto-inverso);
+  padding-block: calc(var(--alto-header) + var(--esp-xs)) var(--esp-lg);
+  min-height: 100svh;
+}
+.ca-rejilla { display: grid; gap: var(--esp-md); }
+.ca-foto { margin: 0; position: relative; }
+.ca-foto img { display: block; width: 100%; height: auto; object-fit: cover; }
+.ca-foto .credito {
+  position: absolute; inset-inline-end: var(--esp-3xs); inset-block-end: var(--esp-3xs);
+  background: rgb(var(--verde-bosque-hondo-rgb) / 0.75); color: var(--color-texto-inverso);
+  padding: 0.1em var(--esp-2xs); border-radius: var(--radio-xs);
+}
+.ca-foto--principal img { aspect-ratio: 4 / 3; max-height: 30svh; object-position: 50% 30%; border-radius: 0 var(--radio-hoja) 0 var(--radio-hoja); }
+.ca-fotos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--esp-xs); }
+.ca-fotos img { aspect-ratio: 4 / 3; border-radius: var(--radio-xs); }
+.ca-titulo {
+  font-family: var(--fuente-display); font-weight: var(--peso-display);
+  font-variation-settings: var(--ejes-display); font-size: var(--paso-5);
+  line-height: var(--alto-linea-apretado); letter-spacing: var(--tracking-display);
+  color: var(--color-texto-inverso); margin: 0 0 var(--esp-2xs); text-wrap: balance;
+}
+.ca-titulo span { color: var(--color-destacado); }
+.ca-frase { font-size: var(--fs-grande); font-weight: var(--peso-ligero); color: var(--color-texto-inverso-suave); margin: 0 0 var(--esp-md); }
+.ca-ficha {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--esp-sm);
+  border: 1px solid var(--color-borde-inverso); border-radius: 0 var(--radio-hoja-menor) 0 var(--radio-hoja-menor);
+  padding: var(--esp-sm) var(--esp-md); margin: 0 0 var(--esp-md);
+}
+.ca-ficha dl { margin: 0; display: grid; gap: var(--esp-2xs); }
+.ca-ficha div { display: grid; gap: 0.1em; }
+.ca-ficha dt { font-family: var(--fuente-titulo); font-size: var(--fs-eyebrow); font-weight: var(--peso-medio); letter-spacing: var(--tracking-rotulo); text-transform: uppercase; color: var(--color-texto-inverso-suave); }
+.ca-ficha dd { margin: 0; font-family: var(--fuente-display); font-size: var(--paso-2); line-height: var(--alto-linea-titulo); color: var(--color-texto-inverso); }
+.ca-ficha dd[data-por-confirmar] { font-family: var(--fuente-titulo); font-size: var(--fs-cuerpo); color: var(--color-destacado); }
+.ca-palitos { display: block; height: var(--paso-6); width: auto; overflow: visible; color: var(--color-destacado); }
+.ca-palitos path { fill: none; stroke: currentColor; stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+/* stroke-dashoffset: misma técnica de trazo que .icono-traza del sitio. */
+.js .ca-palitos path { animation: ca-trazar var(--dur-lenta) var(--ease-traza) both; animation-delay: calc(350ms + var(--i, 0) * var(--retardo-linea) * 2); }
+@keyframes ca-trazar { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.ca-invitacion { font-family: var(--fuente-display); font-size: var(--paso-2); line-height: var(--alto-linea-titulo); color: var(--color-texto-inverso); margin: 0 0 var(--esp-sm); }
+.ca-boton { width: 100%; }
+.ca-galeria { order: -1; }
+.ca-pie { display: grid; gap: var(--esp-sm); margin-block-start: var(--esp-lg); }
+.ca-aliados {
+  display: flex; align-items: center; justify-content: center; gap: var(--esp-md);
+  background: var(--color-fondo); color: var(--color-texto);
+  border-radius: var(--radio-hoja-menor) 0 var(--radio-hoja-menor) 0;
+  padding: var(--esp-xs) var(--esp-md);
+}
+.ca-aliados img { display: block; height: auto; background-color: transparent; } /* base.css pone fondo gris de carga a todo img */
+.ca-aliados__vegas { width: 6.5rem; }
+.ca-aliados__sonora { display: flex; align-items: center; gap: var(--esp-2xs); color: var(--color-texto); text-decoration: none; min-height: 2.75rem; }
+.ca-aliados__sonora img { width: 3.25rem; mix-blend-mode: multiply; filter: grayscale(1); }
+.ca-aliados__sonora b { font-family: var(--fuente-display); font-size: var(--paso-1); font-weight: var(--peso-display-menor); }
+.ca-aliados__mas { color: var(--color-texto-suave); }
+.ca-legal { background: var(--color-fondo-hondo); color: var(--color-texto-inverso-suave); font-size: var(--fs-micro); text-align: center; max-width: none; padding: var(--esp-sm) var(--padding-contenedor) calc(var(--esp-sm) + 4.5rem); margin: 0; }
+.ca-legal a { color: var(--color-texto-inverso); }
+@media (min-width: 48em) { .ca-boton { width: auto; } }
+@media (min-width: 60em) {
+  .ca-censo { padding-block: calc(var(--alto-header) + var(--esp-xl)) var(--esp-xl); }
+  .ca-rejilla { grid-template-columns: 1fr 1fr; gap: var(--esp-2xl); align-items: center; }
+  .ca-titulo { font-size: var(--paso-6); }
+  .ca-galeria { order: 0; }
+  .ca-pie { grid-template-columns: 1fr 1fr; align-items: center; gap: var(--esp-2xl); }
+  .ca-foto--principal img { aspect-ratio: 5 / 4; max-height: 58svh; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Vegas del Verde", "item": "https://vegasdelverde.co/" },
+    { "@type": "ListItem", "position": 2, "name": "Censo Navideño de Aves 2026", "item": "https://vegasdelverde.co/censo-aves.html" }
+  ]
+}
+</script>
+<!-- PENDIENTE: el JSON-LD de tipo Event se agrega cuando SONORA confirme
+     fecha y hora (startDate es obligatorio; no se inventa). -->
+
+<!-- Medición (Meta Pixel + Microsoft Clarity): igual que el resto del sitio,
+     sólo si la persona aceptó las cookies (js/app.js, «vdv-cookies»). -->
+<script>
+window.vdvMedicion = function () {
+  if (window.vdvMedicionOn) return; window.vdvMedicionOn = 1;
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '28408308795489956');
+fbq('track', 'PageView');
+(function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)
+    })(window, document, "clarity", "script", "yhhdzmiljc");
+};
+try { if (localStorage.getItem('vdv-cookies') === 'aceptar') window.vdvMedicion(); } catch (e) { /* sin storage: no se mide */ }
+</script>
+</head>
+<body>
+<a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera" id="cabecera" data-cabecera>
+  <div class="cabecera__interior contenedor contenedor--ancho">
+    <a class="cabecera__volver" href="index.html" aria-label="Volver al inicio de Vegas del Verde">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+        <path d="M19 12H5"/>
+        <path d="M11 18l-6-6 6-6"/>
+      </svg>
+      <span class="cabecera__volver-texto">Regresar</span>
+    </a>
+    <a class="marca" href="index.html#inicio" aria-label="Vegas del Verde, ir al inicio">
+      <picture><source srcset="img/logo/logo-vegas-oficial-400.webp 1x, img/logo/logo-vegas-oficial-800.webp 2x" type="image/webp" /><img class="marca__logo" src="img/logo/logo-vegas-oficial-800.png" width="400" height="250" alt="" decoding="async" /></picture>
+    </a>
+    <nav class="nav" id="nav-principal" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li class="nav__item--secundario"><a class="nav__enlace" href="index.html#nosotros">Nosotros</a></li>
+        <li><a class="nav__enlace" href="espacios.html">Espacios</a></li>
+        <li><a class="nav__enlace" href="planes.html">Planes</a></li>
+        <li><a class="nav__enlace" href="naturaleza.html">Naturaleza</a></li>
+        <li><a class="nav__enlace" href="sendero-ecovital.html">Sendero</a></li>
+        <li><a class="nav__enlace" href="vivero.html">Vivero</a></li>
+        <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
+      </ul>
+      <div class="nav__pie">
+        <a class="btn btn-primario btn-bloque nav__como-llegar" href="contacto.html#ubicacion"><svg class="icono-traza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="20" height="20" style="vertical-align:-4px;margin-inline-end:.5rem"><path d="M12 21s-7-6.2-7-11.2A7 7 0 0 1 12 3a7 7 0 0 1 7 6.8C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></svg>Cómo llegar</a>
+        <a class="btn btn-secundario btn-bloque" href="colegios.html">Salidas escolares</a>
+        <a class="btn btn-secundario btn-bloque" href="plan-vecino.html">Plan vecino</a>
+        <a class="btn btn-whatsapp btn-bloque" href="https://wa.me/573166758362?text=Hola%2C%20quiero%20participar%20en%20el%20Censo%20Navide%C3%B1o%20de%20Aves%202026%20en%20Vegas%20del%20Verde." target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        <a class="btn btn-secundario btn-bloque" href="en/index.html" hreflang="en" lang="en" rel="alternate">Read in English</a>
+      </div>
+    </nav>
+    <div class="cabecera__acciones">
+      <div class="idiomas" role="group" aria-label="Idioma del sitio">
+        <svg class="icono-traza idiomas__globo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="9" pathLength="1"/>
+          <path d="M3 12h18" pathLength="1"/>
+          <path d="M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9Z" pathLength="1"/>
+        </svg>
+        <a class="idiomas__opcion" href="index.html" hreflang="es" lang="es" aria-current="true">ES</a>
+        <a class="idiomas__opcion" href="en/index.html" hreflang="en" lang="en" rel="alternate" aria-label="View this site in English">EN</a>
+      </div>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal" aria-label="Abrir menú de navegación" data-menu>
+        <span class="boton-menu__barras" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="velo-menu" data-cerrar-menu></div>
+
+<a class="llamar-flotante" href="tel:+573166758362" aria-label="Llamar a Vegas del Verde">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"/>
+  </svg>
+</a>
+<a class="whatsapp-flotante" href="https://wa.me/573166758362?text=Hola%2C%20quiero%20participar%20en%20el%20Censo%20Navide%C3%B1o%20de%20Aves%202026%20en%20Vegas%20del%20Verde." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Vegas del Verde sobre el Censo Navideño de Aves">
+  <span class="whatsapp-flotante__pulso" aria-hidden="true"></span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.87 9.87 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Z"/>
+    <path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+  </svg>
+</a>
+
+<main id="contenido">
+<section class="ca-censo" aria-labelledby="ca-titulo">
+  <div class="contenedor contenedor--ancho ca-rejilla">
+    <div class="ca-texto">
+      <h1 id="ca-titulo" class="ca-titulo">Censo Navideño de Aves <span>2026</span></h1>
+      <p class="ca-frase">Vegas del Verde es punto de conteo, junto a SONORA.</p>
+      <div class="ca-ficha">
+        <dl>
+          <div><dt>Fecha</dt><dd><time datetime="2026-12-20">Un domingo 20 de diciembre</time></dd></div>
+          <!-- PENDIENTE: reemplazar cuando SONORA confirme la hora y quitar data-por-confirmar. -->
+          <div><dt>Hora</dt><dd data-por-confirmar>Por confirmar con SONORA</dd></div>
+        </dl>
+        <svg class="ca-palitos" viewBox="0 0 64 48" aria-hidden="true" focusable="false">
+          <path pathLength="1" style="--i:0" d="M10 6c-.8 11 .6 24 0 36"/>
+          <path pathLength="1" style="--i:1" d="M22 7c.6 11-.5 23 .2 35"/>
+          <path pathLength="1" style="--i:2" d="M34 6c-.4 12 .5 24-.2 36"/>
+          <path pathLength="1" style="--i:3" d="M46 7c.5 11-.4 23 .3 35"/>
+          <path pathLength="1" style="--i:4" d="M2 33c19-7 38-15 58-23"/>
+        </svg>
+      </div>
+      <p class="ca-invitacion">Te invitamos a observar, registrar y colaborar.</p>
+      <a class="btn btn-whatsapp btn-grande ca-boton" href="https://wa.me/573166758362?text=Hola%2C%20quiero%20participar%20en%20el%20Censo%20Navide%C3%B1o%20de%20Aves%20del%2020%20de%20diciembre%20en%20Vegas%20del%20Verde." target="_blank" rel="noopener">WhatsApp 316 675 8362</a>
+    </div>
+    <div class="ca-galeria">
+      <figure class="ca-foto ca-foto--principal">
+        <picture>
+          <source type="image/webp" srcset="img/aves/ave-38-carpintero-600.webp 600w, img/aves/ave-38-carpintero-800.webp 800w, img/aves/ave-38-carpintero-1200.webp 1200w" sizes="(min-width: 60em) 44vw, 100vw">
+          <img src="img/aves/ave-38-carpintero-800.jpg" srcset="img/aves/ave-38-carpintero-600.jpg 600w, img/aves/ave-38-carpintero-800.jpg 800w, img/aves/ave-38-carpintero-1200.jpg 1200w" sizes="(min-width: 60em) 44vw, 100vw" width="1300" height="1040" fetchpriority="high" decoding="async" alt="Un carpintero de cresta roja y plumaje negro trepa por el tronco de un árbol en Vegas del Verde">
+        </picture>
+        <figcaption class="credito">Foto: Jesús López</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="contenedor contenedor--ancho ca-pie">
+    <div class="ca-fotos">
+      <figure class="ca-foto">
+        <picture>
+          <source type="image/webp" srcset="img/aves/ave-35-amaziliatzacatl-400.webp 400w, img/aves/ave-35-amaziliatzacatl-600.webp 600w" sizes="(min-width: 60em) 30vw, 46vw">
+          <img src="img/aves/ave-35-amaziliatzacatl-400.jpg" srcset="img/aves/ave-35-amaziliatzacatl-400.jpg 400w, img/aves/ave-35-amaziliatzacatl-600.jpg 600w" sizes="(min-width: 60em) 30vw, 46vw" width="1040" height="1300" loading="lazy" decoding="async" alt="Un colibrí verde de pico largo posado sobre una flor amarilla de heliconia">
+        </picture>
+        <figcaption class="credito">Foto: Jaime Suárez</figcaption>
+      </figure>
+      <figure class="ca-foto">
+        <picture>
+          <source type="image/webp" srcset="img/aves/ave-47-stilpnia-cyanicollis-400.webp 400w, img/aves/ave-47-stilpnia-cyanicollis-600.webp 600w" sizes="(min-width: 60em) 30vw, 46vw">
+          <img src="img/aves/ave-47-stilpnia-cyanicollis-400.jpg" srcset="img/aves/ave-47-stilpnia-cyanicollis-400.jpg 400w, img/aves/ave-47-stilpnia-cyanicollis-600.jpg 600w" sizes="(min-width: 60em) 30vw, 46vw" width="867" height="1300" loading="lazy" decoding="async" alt="Una tangara de cabeza azul intenso posada entre ramas con frutos oscuros">
+        </picture>
+        <figcaption class="credito">Foto: Leyner Lozano</figcaption>
+      </figure>
+    </div>
+    <div class="ca-aliados">
+      <img class="ca-aliados__vegas" src="img/logo/logo-vegas-oficial-400.png" srcset="img/logo/logo-vegas-oficial-400.png 1x, img/logo/logo-vegas-oficial-800.png 2x" width="400" height="250" alt="Vegas del Verde" loading="lazy" decoding="async">
+      <span class="ca-aliados__mas" aria-hidden="true">+</span>
+      <a class="ca-aliados__sonora" href="https://instagram.com/avesnorandinas" target="_blank" rel="noopener" aria-label="SONORA, Sociedad Ornitológica del Nororiente Andino, en Instagram">
+        <picture><source srcset="img/logo/logo-sonora.webp" type="image/webp"><img src="img/logo/logo-sonora.png" width="240" height="240" alt="" loading="lazy" decoding="async"></picture>
+        <b>SONORA</b>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+<p class="ca-legal">© <span data-anio>2026</span> Vegas del Verde · Floridablanca, Santander · <a href="https://vegasdelverde.co/">vegasdelverde.co</a></p>
+<script src="js/app.js?v=85ed8f54" defer></script>
+</body>
+</html>
