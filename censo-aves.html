@@ -119,8 +119,26 @@
   ]
 }
 </script>
-<!-- PENDIENTE: el JSON-LD de tipo Event se agrega cuando SONORA confirme
-     fecha y hora (startDate es obligatorio; no se inventa). -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Censo Navideño de Aves 2026 en Vegas del Verde",
+  "description": "Vegas del Verde es punto de conteo del Censo Navideño de Aves 2026, actividad de ciencia ciudadana junto a SONORA (Sociedad Ornitológica del Nororiente Andino). Te invitamos a observar, registrar y colaborar.",
+  "startDate": "2026-12-20T06:30:00-05:00",
+  "endDate": "2026-12-20T11:00:00-05:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+    "@type": "Place",
+    "name": "Vegas del Verde",
+    "address": { "@type": "PostalAddress", "addressLocality": "Floridablanca", "addressRegion": "Santander", "addressCountry": "CO" }
+  },
+  "image": ["https://vegasdelverde.co/img/aves/ave-38-carpintero-1200.jpg"],
+  "organizer": { "@type": "Organization", "name": "Vegas del Verde", "url": "https://vegasdelverde.co/" },
+  "url": "https://vegasdelverde.co/censo-aves.html"
+}
+</script>
 
 <!-- Medición (Meta Pixel + Microsoft Clarity): igual que el resto del sitio,
      sólo si la persona aceptó las cookies (js/app.js, «vdv-cookies»). -->
