@@ -42,7 +42,10 @@
   background: var(--color-fondo-oscuro); color: var(--color-texto-inverso);
   padding-block: calc(var(--alto-header) + var(--esp-xs)) var(--esp-lg);
   min-height: 100svh;
+  position: relative; isolation: isolate; overflow: hidden;
 }
+.ca-censo::before { content: ""; position: absolute; inset: -40px; z-index: -2; background: url("img/sendero/sendero-hero.jpg") center / cover no-repeat; filter: blur(16px) saturate(1.15); }
+.ca-censo::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(var(--verde-bosque-hondo-rgb) / 0.50), rgb(var(--verde-bosque-hondo-rgb) / 0.78)); }
 .ca-rejilla { display: grid; gap: var(--esp-md); }
 .ca-foto { margin: 0; position: relative; }
 .ca-foto img { display: block; width: 100%; height: auto; object-fit: cover; }
