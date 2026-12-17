@@ -1592,3 +1592,14 @@ body.menu-abierto .nav {
 /* El aviso del evento, sólido y con borde de acción para que se vea al abrir. */
 .evento-flotante { background-color: var(--color-superficie-solida); border: 2px solid var(--color-accion); }
 .evento-flotante__rotulo { letter-spacing: 0.06em; }
+
+/* ---- Ventana del Censo (2026-12-17) ---- */
+.ventana-censo { width: min(24rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; overflow: auto; border: 0; border-radius: 1.25rem; background: var(--color-superficie-solida); color: var(--color-texto); box-shadow: var(--sombra-lg); }
+.ventana-censo::backdrop { background: rgb(0 0 0 / 0.65); }
+.ventana-censo__foto { display: block; width: 100%; height: auto; max-height: 38dvh; object-fit: cover; }
+.ventana-censo__cuerpo { display: grid; gap: var(--esp-xs); padding: var(--esp-md); text-align: center; }
+.ventana-censo__cuerpo p, .ventana-censo__titulo { margin: 0; }
+.ventana-censo__rotulo { font-size: var(--fs-pequeno); font-weight: var(--peso-medio); }
+.ventana-censo__titulo { font-family: var(--fuente-display); font-size: 1.7rem; line-height: 1.15; }
+.ventana-censo__ver { color: inherit; padding-block: var(--esp-2xs); }
+.ventana-censo__cerrar { position: absolute; top: 0.6rem; right: 0.6rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: rgb(0 0 0 / 0.6); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; }

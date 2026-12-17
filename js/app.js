@@ -772,3 +772,37 @@
   document.body.appendChild(caja);
   requestAnimationFrame(() => requestAnimationFrame(() => caja.classList.add('esta-visible')));
 })();
+
+/* ==========================================================================
+   VENTANA DEL CENSO (2026-12-17, pedido del cliente): al abrir el inicio,
+   el evento en el centro. Solo en el inicio y solo hasta que termine.
+   ========================================================================== */
+(() => {
+  const pastilla = document.querySelector('.evento-flotante__enlace');
+  if (!pastilla || !document.getElementById('inicio') || location.hash) return;
+  if (Date.now() > Date.parse('2026-12-20T11:00:00-05:00')) return;
+  const enlace = pastilla.getAttribute('href');
+  const base = enlace.replace('censo-aves.html', '');
+  const en = (document.documentElement.lang || 'es').toLowerCase().startsWith('en');
+  const t = en
+    ? { rotulo: 'Sunday, December 20 · 6:30 – 11:00 a.m.', titulo: 'Christmas Bird Count', texto: 'Vegas del Verde is a counting point, with SONORA.', reservar: 'Book on WhatsApp', ver: 'See the event', cerrar: 'Close', msg: 'Hi, I want to book my spot for the Bird Count on December 20' }
+    : { rotulo: 'Domingo 20 de diciembre · 6:30 a 11:00 a. m.', titulo: 'Censo Navideño de Aves', texto: 'Vegas del Verde es punto de conteo, junto a SONORA.', reservar: 'Reservar por WhatsApp', ver: 'Ver el evento', cerrar: 'Cerrar', msg: 'Hola, quiero reservar mi cupo para el Censo de Aves del 20 de diciembre' };
+  const d = document.createElement('dialog');
+  if (typeof d.showModal !== 'function') return;
+  d.className = 'ventana-censo';
+  d.setAttribute('aria-labelledby', 'ventana-censo-titulo');
+  d.innerHTML = `<button type="button" class="ventana-censo__cerrar" aria-label="${t.cerrar}">&times;</button>
+    <img class="ventana-censo__foto" src="${base}img/aves/ave-38-carpintero-800.webp" width="800" height="640" alt="">
+    <div class="ventana-censo__cuerpo">
+      <p class="ventana-censo__rotulo">${t.rotulo}</p>
+      <h2 class="ventana-censo__titulo" id="ventana-censo-titulo">${t.titulo}</h2>
+      <p>${t.texto}</p>
+      <a class="btn btn-whatsapp btn-bloque" target="_blank" rel="noopener" href="https://wa.me/573166758362?text=${encodeURIComponent(t.msg)}">${t.reservar}</a>
+      <a class="ventana-censo__ver" href="${enlace}">${t.ver} &rarr;</a>
+    </div>`;
+  d.querySelector('.ventana-censo__cerrar').addEventListener('click', () => d.close());
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+  d.addEventListener('close', () => d.remove());
+  document.body.appendChild(d);
+  d.showModal();
+})();
