@@ -706,7 +706,7 @@
       // Un fotograma de por medio para que la transición de entrada corra.
       setTimeout(() => {
         requestAnimationFrame(() => eventoFlotante.classList.add('esta-visible'));
-      }, reduceMotion ? 0 : 900);
+      }, 0); // apenas abre la página (2026-12-17)
 
       const cerrar = eventoFlotante.querySelector('.evento-flotante__cerrar');
       if (cerrar) {

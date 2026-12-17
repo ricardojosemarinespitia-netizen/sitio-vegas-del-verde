@@ -1577,3 +1577,18 @@ body.menu-abierto .nav {
 .aviso-cookies__botones { display: flex; gap: var(--esp-xs); flex: 0 0 auto; margin-inline-start: auto; }
 .aviso-cookies__boton { flex: 0 0 auto; min-height: 2.75rem; }
 @media (prefers-reduced-motion: reduce) { .aviso-cookies { transition: none; } }
+
+/* ---- 2026-12-17 · Flotantes más grandes y aviso de cookies sin tapar -----
+   Pedido del cliente: WhatsApp y llamar un poco más grandes, y el aviso de
+   cookies por ENCIMA de ellos (nunca encima), para que no tape ni los botones
+   ni el aviso del evento. */
+.whatsapp-flotante, .llamar-flotante { width: 3.5rem; height: 3.5rem; }
+.whatsapp-flotante svg { width: 1.8rem; height: 1.8rem; }
+.llamar-flotante svg { width: 1.6rem; height: 1.6rem; }
+.llamar-flotante { bottom: calc(var(--esp-xs) + 3.5rem + var(--esp-2xs)); }
+@media (max-width: 40em) { .llamar-flotante { bottom: calc(var(--esp-2xs) + 3.5rem + var(--esp-2xs)); } }
+.evento-flotante { max-width: calc(100vw - var(--esp-xs) * 3 - 3.5rem); min-height: 3.5rem; }
+.aviso-cookies { bottom: calc(var(--esp-xs) * 2 + 7rem + var(--esp-2xs)); }
+/* El aviso del evento, sólido y con borde de acción para que se vea al abrir. */
+.evento-flotante { background-color: var(--color-superficie-solida); border: 2px solid var(--color-accion); }
+.evento-flotante__rotulo { letter-spacing: 0.06em; }
